@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reddit 爬虫工具</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔍 Reddit 爬虫工具</h1>
+            <p class="subtitle">爬取 Reddit 指定 subreddit 的帖子并导出为 Markdown</p>
+        </header>
+
+        <main>
+            <form id="scrapeForm" class="form-card">
+                <div class="form-group">
+                    <label for="subreddit">Subreddit 名称 <span class="required">*</span></label>
+                    <input 
+                        type="text" 
+                        id="subreddit" 
+                        name="subreddit" 
+                        placeholder="例如: python, programming, technology"
+                        required
+                    >
+                    <small class="hint">不需要输入 r/，直接输入名称即可</small>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="sortBy">排序方式 <span class="required">*</span></label>
+                        <select id="sortBy" name="sortBy" required>
+                            <option value="hot">热门 (Hot)</option>
+                            <option value="new">最新 (New)</option>
+                            <option value="top">最高分 (Top)</option>
+                            <option value="rising">上升中 (Rising)</option>
+                            <option value="controversial">有争议的 (Controversial)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group" id="timeFilterGroup" style="display: none;">
+                        <label for="timeFilter">时间范围</label>
+                        <select id="timeFilter" name="timeFilter">
+                            <option value="hour">最近一小时</option>
+                            <option value="day">今天</option>
+                            <option value="week">本周</option>
+                            <option value="month">本月</option>
+                            <option value="year">今年</option>
+                            <option value="all" selected>所有时间</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="limit">爬取数量 <span class="required">*</span></label>
+                    <input 
+                        type="number" 
+                        id="limit" 
+                        name="limit" 
+                        value="100" 
+                        min="1" 
+                        max="1000" 
+                        required
+                    >
+                    <small class="hint">最少 1 条，最多 1000 条（Reddit API 限制）</small>
+                </div>
+
+                <button type="submit" id="submitBtn" class="btn-primary">
+                    开始爬取
+                </button>
+            </form>
+
+            <div id="progressSection" class="progress-card" style="display: none;">
+                <h2>爬取进度</h2>
+                
+                <div class="progress-info">
+                    <div class="status-badge" id="statusBadge">准备中</div>
+                    <div class="progress-text" id="progressText">0 / 0</div>
+                </div>
+
+                <div class="progress-bar-container">
+                    <div class="progress-bar" id="progressBar"></div>
+                </div>
+
+                <p class="message" id="messageText"></p>
+
+                <div id="resultSection" style="display: none;">
+                    <div class="result-box">
+                        <p>✅ 爬取完成！</p>
+                        <p>文件已保存: <code id="resultFile"></code></p>
+                        <button onclick="location.reload()" class="btn-secondary">
+                            再次爬取
+                        </button>
+                    </div>
+                </div>
+
+                <div id="errorSection" style="display: none;">
+                    <div class="error-box">
+                        <p>❌ 爬取失败</p>
+                        <p id="errorText"></p>
+                        <button onclick="location.reload()" class="btn-secondary">
+                            重试
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>
+                使用 Reddit API (PRAW) 构建 | 
+                <a href="https://github.com" target="_blank">查看源码</a>
+            </p>
+        </footer>
+    </div>
+
+    <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
+
