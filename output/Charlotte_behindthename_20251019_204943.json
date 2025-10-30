@@ -1,0 +1,120 @@
+{
+  "success": true,
+  "name": "Charlotte",
+  "data": {
+    "gender": "Feminine",
+    "usage": [
+      "French",
+      "English",
+      "German",
+      "Swedish",
+      "Norwegian",
+      "Danish",
+      "Dutch"
+    ],
+    "pronunciation": [
+      {
+        "ipa": "/ʃaʁ.lɔt/",
+        "language": "French"
+      },
+      {
+        "ipa": "/ˈʃɑɹ.lət/",
+        "language": "American English"
+      },
+      {
+        "ipa": "/ˈʃɑː.lət/",
+        "language": "British English"
+      },
+      {
+        "ipa": "/ʃaʁ.ˈlɔ.tə/",
+        "language": "German"
+      },
+      {
+        "ipa": "/ɧa.ˈɭoːt/",
+        "language": "Swedish"
+      },
+      {
+        "ipa": "/ʃɑr.ˈlɔ.tə/",
+        "language": "Dutch"
+      }
+    ],
+    "meaning": "French feminine diminutive of Charles . It was introduced to Britain in the 17th century. It was the name of a German-born 18th-century queen consort of Great Britain and Ireland. Another notable bearer was Charlotte Brontë (1816-1855), the eldest of the three Brontë sisters and the author of Jane Eyre and Villette . A famous fictional bearer is the spider in the children's novel Charlotte's Web (1952) by E. B. White. This name was fairly common in France, England and the United States in the early 20th century. It became quite popular in France and England at the end of the 20th century, just when it was at a low point in the United States. It quickly climbed the American charts and entered the top ten in 2014.",
+    "related_names": {
+      "root": [],
+      "variants": [
+        "Charlotta"
+      ],
+      "diminutives": [
+        "Charley",
+        "Charli",
+        "Charlie",
+        "Charly",
+        "Lottie",
+        "Tottie",
+        "Totty",
+        "Lotte",
+        "Lotti",
+        "Lotta",
+        "Lottie",
+        "Lotte",
+        "Lotte",
+        "Lot",
+        "Lotte"
+      ],
+      "other": [
+        "Charlize",
+        "Karalina",
+        "Carla",
+        "Karla",
+        "Karolina",
+        "Karla",
+        "Karolína",
+        "Šarlota",
+        "Kája",
+        "Karoliina",
+        "Liina",
+        "Karoliina",
+        "Iina",
+        "Liina",
+        "Lotta",
+        "Karola",
+        "Karolina",
+        "Sarolta",
+        "Lili",
+        "Lotti",
+        "Séarlait",
+        "Carla",
+        "Carlotta",
+        "Carola",
+        "Carolina",
+        "Lina",
+        "Karlīna",
+        "Karolīna",
+        "Šarlote",
+        "Karolina",
+        "Lina",
+        "Karolina",
+        "Karola",
+        "Karolina",
+        "Carla",
+        "Carlota",
+        "Carolina",
+        "Lina",
+        "Karolina",
+        "Karolína",
+        "Karolina",
+        "Ina",
+        "Inja",
+        "Lina",
+        "Loti",
+        "Carla",
+        "Carlota",
+        "Carolina",
+        "Lina",
+        "Sālote",
+        "Karolina"
+      ]
+    }
+  },
+  "error": null
+}

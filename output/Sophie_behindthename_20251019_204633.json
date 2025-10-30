@@ -1,0 +1,130 @@
+{
+  "success": true,
+  "name": "Sophie",
+  "data": {
+    "gender": "Feminine",
+    "usage": [
+      "French",
+      "English",
+      "German",
+      "Dutch"
+    ],
+    "pronunciation": [
+      {
+        "ipa": "/sɔ.fi/",
+        "language": "French"
+      },
+      {
+        "ipa": "/ˈsoʊ.fi/",
+        "language": "English"
+      },
+      {
+        "ipa": "/zo.ˈfiː/",
+        "language": "German"
+      },
+      {
+        "ipa": "/soː.ˈfi/",
+        "language": "Dutch"
+      }
+    ],
+    "meaning": "French form of Sophia .",
+    "related_names": {
+      "root": [
+        "sophia"
+      ],
+      "variants": [
+        "Sophia",
+        "Sophy",
+        "Sofie",
+        "Sofia",
+        "Sophia",
+        "Sofie",
+        "Sofia",
+        "Sophia"
+      ],
+      "diminutives": [
+        "Fieke",
+        "Soof"
+      ],
+      "other": [
+        "Sophia",
+        "Sofi",
+        "Sofya",
+        "Sofia",
+        "Sofiya",
+        "Sofia",
+        "Sònia",
+        "Sofija",
+        "Sonja",
+        "Sofie",
+        "Žofie",
+        "Soňa",
+        "Sofia",
+        "Sofie",
+        "Sonja",
+        "Vivi",
+        "Sofia",
+        "Viivi",
+        "Sofia",
+        "Sohvi",
+        "Sonja",
+        "Viivi",
+        "Sofía",
+        "Sopia",
+        "Sopio",
+        "Sofia",
+        "Sophia",
+        "Szofi",
+        "Zsófia",
+        "Szófia",
+        "Szonja",
+        "Zsófika",
+        "Zsóka",
+        "Soffía",
+        "Sonja",
+        "Sofia",
+        "Sonia",
+        "Sofija",
+        "Zofija",
+        "Sofija",
+        "Sofija",
+        "Sonja",
+        "Sofia",
+        "Sofie",
+        "Sonja",
+        "Vivi",
+        "Zofia",
+        "Sonia",
+        "Zosia",
+        "Sofia",
+        "Sonia",
+        "Sofia",
+        "Sonia",
+        "Sofia",
+        "Sofiya",
+        "Sofya",
+        "Sonya",
+        "Sofija",
+        "Sonja",
+        "Sofia",
+        "Žofia",
+        "Soňa",
+        "Sofija",
+        "Zofija",
+        "Sonja",
+        "Sofía",
+        "Sofi",
+        "Sonia",
+        "Sofia",
+        "Sofie",
+        "Sofi",
+        "Sonja",
+        "Vivi",
+        "Sofia",
+        "Sofiia",
+        "Sofiya"
+      ]
+    }
+  },
+  "error": null
+}

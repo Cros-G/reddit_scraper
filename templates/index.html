@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reddit 爬虫工具</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="header-content">
+                <div class="header-text">
+                    <h1>🔍 Reddit 爬虫工具</h1>
+                    <p class="subtitle">爬取 Reddit 指定 subreddit 的帖子并导出为 Markdown</p>
+                </div>
+                <button id="settingsBtn" class="settings-btn" title="设置 Reddit API 配置">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="3"></circle>
+                        <path d="M12 1v6m0 6v6m5.5-13.5l-4.24 4.24M10.76 13.76l-4.24 4.24M23 12h-6m-6 0H5m13.5 5.5l-4.24-4.24M10.76 10.24l-4.24-4.24"></path>
+                    </svg>
+                </button>
+            </div>
+        </header>
+
+        <main>
+            <form id="scrapeForm" class="form-card">
+                <div class="form-group">
+                    <label for="subreddit">Subreddit 名称 <span class="required">*</span></label>
+                    <input 
+                        type="text" 
+                        id="subreddit" 
+                        name="subreddit" 
+                        placeholder="例如: python, programming, technology"
+                        required
+                    >
+                    <small class="hint">不需要输入 r/，直接输入名称即可</small>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="sortBy">排序方式 <span class="required">*</span></label>
+                        <select id="sortBy" name="sortBy" required>
+                            <option value="hot">热门 (Hot)</option>
+                            <option value="new">最新 (New)</option>
+                            <option value="top">最高分 (Top)</option>
+                            <option value="rising">上升中 (Rising)</option>
+                            <option value="controversial">有争议的 (Controversial)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group" id="timeFilterGroup" style="display: none;">
+                        <label for="timeFilter">时间范围</label>
+                        <select id="timeFilter" name="timeFilter">
+                            <option value="hour">最近一小时</option>
+                            <option value="day">今天</option>
+                            <option value="week">本周</option>
+                            <option value="month">本月</option>
+                            <option value="year">今年</option>
+                            <option value="all" selected>所有时间</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="limit">爬取数量 <span class="required">*</span></label>
+                    <input 
+                        type="number" 
+                        id="limit" 
+                        name="limit" 
+                        value="100" 
+                        min="1" 
+                        max="1000" 
+                        required
+                    >
+                    <small class="hint">最少 1 条，最多 1000 条（Reddit API 限制）</small>
+                </div>
+
+                <div class="form-group">
+                    <label class="checkbox-label">
+                        <input 
+                            type="checkbox" 
+                            id="requireOpComment" 
+                            name="requireOpComment"
+                        >
+                        <span>只保留帖子作者有回复的帖子</span>
+                    </label>
+                    <small class="hint">启用后，只会收录那些帖子作者在评论区有回复的帖子（OP评论）</small>
+                </div>
+
+                <button type="submit" id="submitBtn" class="btn-primary">
+                    开始爬取
+                </button>
+            </form>
+
+            <div id="progressSection" class="progress-card" style="display: none;">
+                <h2>爬取进度</h2>
+                
+                <div class="progress-info">
+                    <div class="status-badge" id="statusBadge">准备中</div>
+                    <div class="progress-text" id="progressText">0 / 0</div>
+                </div>
+
+                <div class="progress-bar-container">
+                    <div class="progress-bar" id="progressBar"></div>
+                </div>
+
+                <p class="message" id="messageText"></p>
+
+                <div id="resultSection" style="display: none;">
+                    <div class="result-box">
+                        <p>✅ 爬取完成！</p>
+                        <p>文件已保存: <code id="resultFile"></code></p>
+                        <button onclick="location.reload()" class="btn-secondary">
+                            再次爬取
+                        </button>
+                    </div>
+                </div>
+
+                <div id="errorSection" style="display: none;">
+                    <div class="error-box">
+                        <p>❌ 爬取失败</p>
+                        <p id="errorText"></p>
+                        <button onclick="location.reload()" class="btn-secondary">
+                            重试
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>
+                使用 Reddit API (PRAW) 构建 | 
+                <a href="https://github.com" target="_blank">查看源码</a>
+            </p>
+        </footer>
+    </div>
+
+    <!-- Settings Modal -->
+    <div id="settingsModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>⚙️ Reddit API 配置</h2>
+                <button class="modal-close" id="modalCloseBtn">&times;</button>
+            </div>
+            
+            <div class="modal-body">
+                <p class="modal-description">
+                    配置你的 Reddit API 凭证。如何获取？
+                    <a href="https://www.reddit.com/prefs/apps" target="_blank">点击这里</a>
+                </p>
+                
+                <form id="configForm">
+                    <div class="form-group">
+                        <label for="clientId">Client ID <span class="required">*</span></label>
+                        <input 
+                            type="text" 
+                            id="clientId" 
+                            name="clientId" 
+                            placeholder="输入 Reddit App Client ID"
+                            required
+                        >
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="clientSecret">Client Secret <span class="required">*</span></label>
+                        <input 
+                            type="password" 
+                            id="clientSecret" 
+                            name="clientSecret" 
+                            placeholder="输入 Reddit App Client Secret"
+                            required
+                        >
+                        <small class="hint">出于安全考虑，密钥部分隐藏</small>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="userAgent">User Agent <span class="required">*</span></label>
+                        <input 
+                            type="text" 
+                            id="userAgent" 
+                            name="userAgent" 
+                            placeholder="例如: reddit_bot"
+                            required
+                        >
+                        <small class="hint">可以是任意描述性文字</small>
+                    </div>
+                    
+                    <div class="modal-footer">
+                        <button type="button" class="btn-secondary" id="cancelBtn">取消</button>
+                        <button type="submit" class="btn-primary" id="saveConfigBtn">保存配置</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
+

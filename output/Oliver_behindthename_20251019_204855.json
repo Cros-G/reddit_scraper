@@ -1,0 +1,95 @@
+{
+  "success": true,
+  "name": "Oliver",
+  "data": {
+    "gender": "Masculine",
+    "usage": [
+      "English",
+      "German",
+      "Swedish",
+      "Norwegian",
+      "Danish",
+      "Finnish",
+      "Estonian",
+      "Catalan",
+      "Serbian",
+      "Croatian",
+      "Macedonian",
+      "Czech",
+      "Slovak",
+      "Carolingian Cycle"
+    ],
+    "pronunciation": [
+      {
+        "ipa": "/ˈɑl.ɪ.vəɹ/",
+        "language": "American English"
+      },
+      {
+        "ipa": "/ˈɒl.ɪ.və/",
+        "language": "British English"
+      },
+      {
+        "ipa": "/ˈoː.li.vɐ/",
+        "language": "German"
+      },
+      {
+        "ipa": "/ˈo.li.ʋer/",
+        "language": "Finnish"
+      },
+      {
+        "ipa": "/u.ɫi.ˈβe/",
+        "language": "Catalan"
+      },
+      {
+        "ipa": "/ˈo.lɪ.vɛr/",
+        "language": "Czech"
+      },
+      {
+        "ipa": "/ˈɔ.li.vɛr/",
+        "language": "Slovak"
+      }
+    ],
+    "meaning": "From Old French Olivier , which was possibly derived from Latin oliva \"olive tree\" [1] . Alternatively there could be an underlying Germanic name, such as Old Norse Áleifr (see Olaf ) or Frankish Alawar (see Álvaro ), with the spelling altered by association with the Latin word. In the Middle Ages the name became well-known in Western Europe because of the French epic La Chanson de Roland , in which Olivier is a friend and advisor to the hero Roland . In England Oliver was a common medieval name, however it became rare after the 17th century because of the military commander Oliver Cromwell, who ruled the country following the civil war. The name was revived in the 19th century, perhaps due in part to the title character in Charles Dickens' novel Oliver Twist (1838), about a poor orphan living on the streets of London. It became very popular at the beginning of the 21st century, reaching the top rank for boys in England and Wales in 2009 and entering the top ten in the United States in 2017.",
+    "related_names": {
+      "root": [
+        "oliva"
+      ],
+      "variants": [
+        "Olivier"
+      ],
+      "diminutives": [
+        "Oli",
+        "Ollie",
+        "Olly",
+        "Oli",
+        "Olle"
+      ],
+      "other": [
+        "Olivera",
+        "Olivera",
+        "Olivera",
+        "Olivier",
+        "Olivier",
+        "Olivér",
+        "Óliver",
+        "Oliviero",
+        "Olivers",
+        "Noll",
+        "Olivier",
+        "Oliwer",
+        "Oliwier",
+        "Oliverio",
+        "Oliver",
+        "Oliver",
+        "Oliverson",
+        "Oliver",
+        "Oliversen",
+        "Oliversson",
+        "Óliver",
+        "Olivér",
+        "Ólíver"
+      ]
+    }
+  },
+  "error": null
+}

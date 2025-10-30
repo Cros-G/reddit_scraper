@@ -1,0 +1,92 @@
+{
+  "success": true,
+  "name": "Olivia",
+  "data": {
+    "gender": "Feminine",
+    "usage": [
+      "English",
+      "Italian",
+      "Spanish",
+      "French",
+      "German",
+      "Finnish",
+      "Swedish",
+      "Norwegian",
+      "Danish",
+      "Dutch"
+    ],
+    "pronunciation": [
+      {
+        "ipa": "/oʊ.ˈlɪv.i.ə/",
+        "language": "English"
+      },
+      {
+        "ipa": "/ə.ˈlɪv.i.ə/",
+        "language": "English"
+      },
+      {
+        "ipa": "/o.ˈli.vja/",
+        "language": "Italian"
+      },
+      {
+        "ipa": "/o.ˈli.βja/",
+        "language": "Spanish"
+      },
+      {
+        "ipa": "/ɔ.li.vja/",
+        "language": "French"
+      },
+      {
+        "ipa": "/o.ˈliː.vi̯a/",
+        "language": "German"
+      },
+      {
+        "ipa": "/ˈo.li.ʋi.ɑ/",
+        "language": "Finnish"
+      },
+      {
+        "ipa": "/oː.ˈli.vi.aː/",
+        "language": "Dutch"
+      }
+    ],
+    "meaning": "This name was used in this spelling by William Shakespeare for a character in his comedy Twelfth Night (1602). This was a rare name in Shakespeare's time [1] that may have been based on Oliva or Oliver , or directly on the Latin word oliva meaning \"olive\" . In the play Olivia is a noblewoman wooed by Duke Orsino . Instead she falls in love with his messenger Cesario, who is actually Viola in disguise. Olivia has been used in the English-speaking world since the 18th century, though it did not become overly popular until the last half of the 20th century. Its rise in popularity in the 1970s may have been inspired by a character on the television series The Waltons (1972-1982) [2] or the singer Olivia Newton-John (1948-2022). In 1989 it was borne by a young character on The Cosby Show , which likely accelerated its growth. It reached the top rank in England and Wales by 2008 and in the United States by 2019. A famous bearer was the British-American actress Olivia de Havilland (1916-2020).",
+    "related_names": {
+      "root": [
+        "oliva"
+      ],
+      "variants": [
+        "Alivia",
+        "Olyvia"
+      ],
+      "diminutives": [
+        "Liv",
+        "Livia",
+        "Livvy",
+        "Livy",
+        "Ollie",
+        "Viivi",
+        "Vivi",
+        "Vivi",
+        "Vivi"
+      ],
+      "other": [
+        "Olivija",
+        "Olívie",
+        "Olivie",
+        "Olívia",
+        "Olīvija",
+        "Olivija",
+        "Oliwia",
+        "Olívia",
+        "Oliviya",
+        "Olívia",
+        "Olivija",
+        "Oliviya",
+        "Olívia",
+        "Ólivía",
+        "Olīvia"
+      ]
+    }
+  },
+  "error": null
+}

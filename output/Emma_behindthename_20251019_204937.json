@@ -1,0 +1,96 @@
+{
+  "success": true,
+  "name": "Emma",
+  "data": {
+    "gender": "Feminine",
+    "usage": [
+      "English",
+      "French",
+      "Italian",
+      "Spanish",
+      "Catalan",
+      "Swedish",
+      "Norwegian",
+      "Danish",
+      "Icelandic",
+      "Finnish",
+      "Latvian",
+      "Dutch",
+      "German",
+      "Hungarian",
+      "Germanic"
+    ],
+    "pronunciation": [
+      {
+        "ipa": "/ˈɛm.ə/",
+        "language": "English"
+      },
+      {
+        "ipa": "/ɛ.ma/",
+        "language": "French"
+      },
+      {
+        "ipa": "/ˈem.ma/",
+        "language": "Spanish"
+      },
+      {
+        "ipa": "/ˈem.mɑ/",
+        "language": "Finnish"
+      },
+      {
+        "ipa": "/ˈɛ.maː/",
+        "language": "Dutch"
+      },
+      {
+        "ipa": "/ˈɛ.ma/",
+        "language": "German"
+      },
+      {
+        "ipa": "/ˈɛm.mɒ/",
+        "language": "Hungarian"
+      }
+    ],
+    "meaning": "Originally a short form of Germanic names that began with the element irmin meaning \"whole\" or \"great\" (Proto-Germanic * ermunaz ). It was introduced to England by Emma of Normandy, who was the wife both of King Ethelred II (and by him the mother of Edward the Confessor) and later of King Canute. It was also borne by an 11th-century Austrian saint , who is sometimes called Hemma . After the Norman Conquest this name became common in England. It was revived in the 18th century, perhaps in part due to Matthew Prior's 1709 poem Henry and Emma [2] . It was also used by Jane Austen for the central character, the matchmaker Emma Woodhouse, in her novel Emma (1816). In the United States, it was third in rank in 1880 (behind only the ubiquitous Mary and Anna ). It declined steadily over the next century, beginning another rise in the 1980s and eventually becoming the most popular name for girls in 2008. At this time it also experienced similar levels of popularity elsewhere, including the United Kingdom (where it began rising a decade earlier), Germany, France, Italy, Spain, Scandinavia and the Netherlands. Famous bearers include the actresses Emma Thompson (1959-), Emma Stone (1988-) and Emma Watson (1990-).",
+    "related_names": {
+      "root": [
+        "ermun",
+        "irmin"
+      ],
+      "variants": [
+        "Ema",
+        "Ima",
+        "Irma"
+      ],
+      "diminutives": [
+        "Em",
+        "Emmie",
+        "Emmy",
+        "Emmy",
+        "Emy",
+        "Emmy",
+        "Emmi",
+        "Emmy",
+        "Emmy"
+      ],
+      "other": [
+        "Ema",
+        "Ema",
+        "Ema",
+        "Ime",
+        "Imke",
+        "Irma",
+        "Ema",
+        "Irma",
+        "Imke",
+        "Ema",
+        "Irmina",
+        "Ema",
+        "Ema",
+        "Ema",
+        "Irma",
+        "Emmá"
+      ]
+    }
+  },
+  "error": null
+}
